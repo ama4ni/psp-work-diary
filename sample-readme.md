@@ -1,22 +1,11 @@
-# Profile: Joe Bloggs
+# Profile: Amaani Elwageh
 
-### Team: IBM One
+### Team: Team 2 Bochum
 
-### Weekly Session: Monday 10:00
+### Weekly Session: Friday 02:00
 
 ### Team Members
-- *Joe Bloggs*
-- Fred Smith
-- Ibrahim Mahama
-- Aisha Ahmed
-
-
-**_Alternatively in a table_**
-
-
-|  |  |
-| ------------ | ------------- |
-| Name | Joe Bloggs  |
-| Team | IBM2 |
-| Session | Monday 10:00 |
-| Team | Fred Smith, Ibrahim Mahama, Aisha Ahmed |
+- Zahra Sabah
+- Alex Abrahama
+- Joylin theresa Joseph
+- Shanaz Qanbari
