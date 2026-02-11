@@ -2,6 +2,7 @@
 
 ## Recipie book
 ### my group collaboratly built a recipie book.
+https://github.com/edamame91/team-recipe-book
 <img width="613" height="349" alt="image" src="https://github.com/user-attachments/assets/f8b1069c-38bf-4ade-a606-9bbcebc2eb36" />
 
 
