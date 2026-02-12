@@ -1,4 +1,4 @@
-# Personality Test and what role i would like to play
+# Personality Test and Role I hope to fulfill.
 
 ### When I took the personality test I scored higeher on Diplomat and Dependable. I think I scored highly as a diplomat because I’m a good listener and I get along well with the other members of my group. I do this by paying attention to how others feel and trying to communicate thoughtfully. I also received a high mark for being dependable because of my practical approach to teamwork. I follow through with the tasks that are assigned to me and with the responsibilities I’ve promised to take care of.
-
+### I look forward to becoming a developer in my team. i believe that by becoming one of the developers in my team would mean that I get to write, test and improve the code. by collaborating with the rest of the developers in my team we make sure that the work flow continues positively.
