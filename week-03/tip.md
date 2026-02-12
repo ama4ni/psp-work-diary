@@ -1,3 +1,7 @@
-# Tips for this week
+# Meeting and zombie appocalypse task
 
-Comment on your teams approach to software development.  How will you approach the sprint week?
+## meeting 
+### On week 3 we had our first meeting with a member of the Sheffield City Coucil.
+
+## Zombie appocalypse 
+### 
