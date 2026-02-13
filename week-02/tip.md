@@ -2,9 +2,10 @@
 
 ## Recipe book
 ### My group and I collaboratly built a recipe book, containing our favourite recipeces.
-https://github.com/edamame91/team-recipe-book
-<img width="613" height="349" alt="image" src="https://github.com/user-attachments/assets/f8b1069c-38bf-4ade-a606-9bbcebc2eb36" />
-<img width="784" height="353" alt="image" src="https://github.com/user-attachments/assets/ffe505e6-4083-4402-ac88-941af2aa2833" />
+### https://github.com/edamame91/team-recipe-book
+### <img width="613" height="349" alt="image" src="https://github.com/user-attachments/assets/f8b1069c-38bf-4ade-a606-9bbcebc2eb36" />
+### <img width="784" height="353" alt="image" src="https://github.com/user-attachments/assets/ffe505e6-4083-4402-ac88-941af2aa2833" />
+### <img width="542" height="400" alt="image" src="https://github.com/user-attachments/assets/a836b4d4-26aa-443f-970e-5b2463b987c6" />
 ### As a team we each cloned the repo, created issues in the project and worked on our own branches instead of the main bracnch directly. Everyone added their own recipe to the index.html file, then committed their changes with messages to link them with issues, and opened our pull requests to review and merge. we also practised resolving merge conflicts by intentionally editing the same line. By going throughthese tasks as a group we are now more confident in planning tasks, branching our code, reviewing our code.
 
 ## Meeting preparation
