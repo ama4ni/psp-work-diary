@@ -1,6 +1,6 @@
 # Meeting and zombie appocalypse task
 
-## meeting 
+## Meeting 
 ### <img width="258" height="317" alt="image" src="https://github.com/user-attachments/assets/b92f13de-cbd5-49eb-af9d-24dbc4a921ed" />
 ### This was our first meeting with a member of the sheffield city council, who intoduced us to what they are looking for in a app. He mentioned that they were looking for an app which focuses on clarity and not complexity and most importantly reduce strain on the sheffield city council.
 
