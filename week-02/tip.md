@@ -14,3 +14,6 @@
 ### <img width="237" height="180" alt="image" src="https://github.com/user-attachments/assets/206e45ef-496d-4aa8-aba1-6c346f2dcc2e" />
 ### My group also developed a MoSCow analysis. we agreed that we Must have public transport information, an interactive map, events listing, weather updates, app store availability and core city information such as home screen with live updates, service distruptionsand road closures. For Should have we have put down Accessibility features like clear language and scalable text, parking information and prices, push notifications for the weather, distruptions and events. We mentions that we Could have personalisation features such as saved routes, favourites and event reminders. Finally, we have agreed that we Won't have app payments, complex council cases and commercial advertising.
 
+
+
+
