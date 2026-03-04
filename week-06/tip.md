@@ -3,7 +3,7 @@
 ## 1. Set the Stage,
 ### My group agreed that the sprint week was a challenging experience. It gave us the chance to work closely together and get a real sense of what a professional work environment feels like. We rated the week a 4/5. Our time wasn’t just focused on building the app as it also involved learning new things, whether that meant picking up a new language or deepening our understanding of one we already knew.
 ## 2. Gather Data – what went well and even better if,
-### <img width="1215" height="1620" alt="image" src="https://github.com/user-attachments/assets/34d4c23d-5bfd-4e20-8537-1f92a37279fd" />
+### <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/34d4c23d-5bfd-4e20-8537-1f92a37279fd" />
 ## 3. Generate Insights – Five Whys, 
 ### <img width="316" height="170" alt="image" src="https://github.com/user-attachments/assets/c6f94eed-f22e-42dc-ac06-dc5fd0c167fc" />
 ## 4. Decide What to Do – Action Plan, 
