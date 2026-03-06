@@ -1,3 +1,1 @@
-# Tips for this week
-
-Consider any deployment and/or documentation issues for the project.
+# week 7 - Testing
