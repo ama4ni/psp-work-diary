@@ -1,2 +1,3 @@
-# last day of speint week 
-### retrospective work, talk with team members about our next steps and whats left
+# Last day of sprint week 
+
+ Had a Talk with team members about our next steps and started writing the task 2 report.
